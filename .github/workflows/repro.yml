@@ -1,6 +1,7 @@
 name: repro
 on:
   push:
+    paths-ignore: ["README.md", "demo.gif"]
   workflow_dispatch:
 permissions:
   contents: read
