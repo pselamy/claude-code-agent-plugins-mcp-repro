@@ -1,0 +1,5 @@
+{
+  "name": "repro",
+  "owner": { "name": "repro" },
+  "plugins": [{ "name": "portable-demo", "source": "./portable-demo" }]
+}
